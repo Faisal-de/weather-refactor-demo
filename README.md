@@ -1,16 +1,44 @@
-# Weather Refactor Demo
-This repository showcases refactored logic for an Angular-based weather application.
-
-## Overview
-This project focuses on improving error handling and removing unnecessary console logs from an existing Angular codebase, ensuring a cleaner and more professional production environment.
+# Weather CLI App
+A simple Python-based weather CLI application for fetching current weather data using the OpenWeatherMap API.
 
 ## Features
--   Refactored core logic for better maintainability.
--   Enhanced error handling and reporting.
--   Cleaned up development-only logs.
+-   Fetch current weather (temperature and description) for any city.
+-   Professional error handling for common API and network issues.
+
+## Prerequisites
+-   Python 3.x installed on your machine.
+-   An API key from [OpenWeatherMap](https://openweathermap.org/api).
 
 ## Setup
-To run the project, ensure you have the necessary Angular environment set up.
+1.  Clone this repository:
+    ```bash
+    git clone https://github.com/Faisal-de/weather-refactor-demo.git
+    cd weather-refactor-demo
+    ```
+2.  Install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+## Usage
+Run the script using Python and provide a city name and your API key:
+```bash
+python weather/cli.py [CITY_NAME] --key [YOUR_API_KEY]
+```
+Example:
+```bash
+python weather/cli.py "London" --key "your_api_key_here"
+```
+
+## Structure
+```
+weather-app/
+├── weather/
+│   ├── __init__.py
+│   └── cli.py
+├── requirements.txt
+└── README.md
+```
 
 ---
 *Created by Gemini CLI*
